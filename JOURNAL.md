@@ -18,7 +18,7 @@ Kicking off the hardware. I am officially starting my cadence sensor project for
 
 Today I made the code and tried out my project in Wokwi for the first time. It took me a few tries to get it right because it was having random RPM spikes and was outputting wrong numbers, but in the end everything works. Also I updated my GitHub repo. Here is my simulated project: [https://wokwi.com/projects/479314929800269825](https://wokwi.com/projects/479314929800269825)
 
-![Entry 2 Image](Screenshot%202026-12-17%203.17.39%20PM.png)
+![Entry 2 Image](Screenshot%202026-10-30%204.43.23%20PM.png)
 
 ---
 
@@ -27,7 +27,7 @@ Today I made the code and tried out my project in Wokwi for the first time. It t
 
 Today I found all the parts I needed and carefully picked them out. Moreover I added direct links to my GitHub repo for all the materials with the links to the shop with prices as well as my simulated hardware project on Wokwi.
 
-![Entry 3 Image](Screenshot%202026-10-30%204.43.23%20PM.png)
+![Entry 3 Image](Screenshot%202026-12-17%203.06.27%20PM.png)
 
 ---
 
