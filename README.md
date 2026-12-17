@@ -4,7 +4,8 @@
 This project is an open-source, dual-protocol (ANT+ and BLE) cycling cadence sensor designed for triathlon training, built around the Seeed Studio XIAO nRF52840 microcontroller and a KY-003 Hall Effect sensor.
 
 ## Visual Documentation
-![3D Enclosure Render](cad/cadence-render.png)
+<img width="927" height="580" alt="Screenshot 2026-11-02 4 39 37 PM" src="https://github.com/user-attachments/assets/fb937882-3142-41d5-b6b7-6f373b4d4872" />
+
 
 ## Bill of Materials (BOM)
 
