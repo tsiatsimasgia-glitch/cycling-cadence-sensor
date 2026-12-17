@@ -5,6 +5,15 @@ An open-source, ultra-lightweight cycling cadence tracker utilizing the Nordic n
 ## 🚀 Live Interactive Simulator
 
 [Launch Live Wokwi Cadence Simulator](https://wokwi.com/projects/479314929800269825)
+Part,Type,Quantity,Unit price (EUR),Line total (EUR),Link,Vendor,Funding,Notes,Purpose
+Seeed Studio XIAO nRF52840,Part,1,18.00,18.00,https://www.skroutz.gr/s/56684970/Seeed-Studio-Xiao-Nrf52840.html,,Grant,,Core microcontroller with native BLE and ANT+ radio support.
+KY-003 Digital Hall Effect Sensor,Part,1,2.00,2.00,https://www.skroutz.gr/s/31876151/Optum-Magnitikos-Aisthitiras-KY-003.html,,Grant,,High-precision magnetic sensor to register pedal rotations.
+Battery Holder 1xCR2032,Part,1,5.00,5.00,https://www.skroutz.gr/s/30290613/Goobay-Vasi-Mpatarias-56617.html?product_id=316269338&sponsored=listing,,Grant,,Ultra-lightweight 3V power delivery matrix for the bike crank.
+Battery,Part,1,4.00,4.00,https://www.skroutz.gr/s/64628022/battery-set-2x-cr2032-duracell-lithium-3v-225mah-20x3-2mm.html,,Grant,,Ultra-lightweight 3V power battery .
+neodymium magnets,Part,1,3.00,3.00,https://www.skroutz.gr/s/64157858/magnitis-diskos-f12x3mm-neodymiou-dynami-elxis-2-5kg.html?product_id=277067241&sponsored=listing,,Grant,,The magnets that will tell the magnetic sensor to capture a full cycle of the cranks
+Shipping,Shipping,1,12.50,12.50,,,Grant,,
+Total,,,,44.50,,,,,
+
 
 ## 📊 Bill of Materials (BOM) & Budget Sourcing (Skroutz)
 
